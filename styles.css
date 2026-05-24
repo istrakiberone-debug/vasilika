@@ -1,0 +1,112 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', Arial, sans-serif;
+    background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%);
+    color: #222;
+    min-height: 100vh;
+}
+header, footer {
+    text-align: center;
+    background: #1763a6;
+    color: #fff;
+    padding: 24px 5vw;
+    border-radius: 8px;
+}
+header h1 {
+    margin-top: 0;
+    margin-bottom: 8px;
+    font-size: 2.2em;
+}
+section {
+    max-width: 900px;
+    margin: 28px auto;
+    background: rgba(255,255,255,0.97);
+    border-radius: 18px;
+    box-shadow: 0 2px 14px rgba(100,150,200,0.1);
+    padding: 18px 4vw 14px 4vw;
+}
+h2 {
+    color: #1763a6;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin-bottom: 16px;
+    line-height: 1.2;
+}
+.city-greetings ul,
+.top-schools ol {
+    margin-left: 22px;
+    font-size: 1.04em;
+}
+.tab-container {
+    margin-bottom: 16px;
+    text-align: center;
+}
+.tab-btn {
+    display: inline-block;
+    background: #e1f2fd;
+    border: none;
+    border-radius: 9px 9px 0 0;
+    color: #1763a6;
+    font-weight: 600;
+    font-size: 1em;
+    padding: 10px 28px;
+    margin-right: 4px;
+    margin-bottom: -2px;
+    cursor: pointer;
+    transition: background .13s;
+}
+.tab-btn.active,
+.tab-btn:hover {
+    background: #1763a6;
+    color: #fff;
+}
+.tab-content {
+    padding: 8px 0;
+}
+.media-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px 34px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.media-item {
+    display: flex;
+    align-items: center;
+    background: #f4fafe;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(120,180,230,0.12);
+    padding: 10px 12px;
+    min-height: 80px;
+    gap: 15px;
+    transition: background 0.1s;
+}
+.media-item:hover {
+    background: #e5f6fd;
+}
+.media-item img {
+    width: 43px;
+    min-width: 43px;
+    height: 64px;
+    object-fit: cover;
+    border-radius: 4px;
+    background: #cce7ff;
+    box-shadow: 0 1px 4px rgba(17,70,150,0.10);
+    margin-right: 7px;
+}
+.media-item span {
+    font-size: 1.02em;
+    color: #1763a6;
+    font-weight: 500;
+}
+@media (max-width: 800px) {
+    section { padding: 13px 3vw 10px 3vw; }
+    .media-list { grid-template-columns: 1fr; gap: 12px; }
+}
+footer {
+    margin-top: 44px;
+    font-size: 1em;
+    border-radius: 0 0 8px 8px;
+}

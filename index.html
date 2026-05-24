@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Выпускной. Поздравления и рекомендации</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Подключаем стили -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Поздравляем с выпускным!</h1>
+        <p>От всех городов России 🎉</p>
+    </header>
+    <section class="city-greetings">
+        <h2>Поздравления от городов</h2>
+        <ul>
+            <li>Москва: "Поздравляем с большим событием! Пусть будущее будет светлым и успешным!"</li>
+            <li>Санкт-Петербург: "Желаем счастья, удачи и творческих успехов!"</li>
+            <li>Казань: "Пусть знания приведут к вершинам успеха!"</li>
+            <li>Новосибирск: "Вперёд к новым открытиям!"</li>
+            <li>Владивосток: "Мечтайте и воплощайте мечты в жизнь!"</li>
+            <!-- Добавьте больше городов по желанию -->
+        </ul>
+    </section>
+    <section class="top-schools">
+        <h2>Топ-5 лучших школ России</h2>
+        <ol>
+            <li>Лицей №1535, Москва</li>
+            <li>Физико-техническая школа, Санкт-Петербург</li>
+            <li>Лицей "Вторая школа", Москва</li>
+            <li>Лицей имени Н.И.Лобачевского, Казань</li>
+            <li>Гимназия №56, Санкт-Петербург</li>
+        </ol>
+    </section>
+    <section class="recommendations">
+        <h2>Рекомендуем прочитать или посмотреть</h2>
+        <div class="tab-container">
+            <button class="tab-btn active" onclick="showTab('comics')">Комиксы Bubble</button>
+            <button class="tab-btn" onclick="showTab('books')">Книги</button>
+        </div>
+        <div class="tab-content" id="comics">
+            <ul class="media-list">
+                <!-- Примеры комиксов Bubble (только 5 для примера, легко вставить 50) -->
+                <li class="media-item">
+                    <img src="https://bubble.ru/html/cover/39x53/791.jpg" alt="Майор Гром">
+                    <span>Майор Гром (А. Габрелянов и др.)</span>
+                </li>
+                <li class="media-item">
+                    <img src="https://bubble.ru/html/cover/39x53/818.jpg" alt="Бесобой">
+                    <span>Бесобой (А. Волков)</span>
+                </li>
+                <li class="media-item">
+                    <img src="https://bubble.ru/html/cover/39x53/834.jpg" alt="Экслибриум">
+                    <span>Экслибриум (Н. Девова)</span>
+                </li>
+                <li class="media-item">
+                    <img src="https://bubble.ru/html/cover/39x53/1060.jpg" alt="Мир">
+                    <span>Мир (Bubble Comics)</span>
+                </li>
+                <li class="media-item">
+                    <img src="https://bubble.ru/html/cover/39x53/840.jpg" alt="Инок">
+                    <span>Инок (Е. Федотов)</span>
+                </li>
+                <!-- ...ещё 45 комиксов по аналогии -->
+            </ul>
+        </div>
+        <div class="tab-content" id="books" style="display:none;">
+            <ul class="media-list">
+                <!-- Примеры книг (только 5 для примера, легко вставить 50) -->
+                <li class="media-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/ru/6/62/Мастер_и_Маргарита_обложка.jpg" alt="Мастер и Маргарита">
+                    <span>Мастер и Маргарита (М. Булгаков)</span>
+                </li>
+                <li class="media-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/ru/8/8f/Преступление_и_наказание_обложка.jpg" alt="Преступление и наказание">
+                    <span>Преступление и наказание (Ф. Достоевский)</span>
+                </li>
+                <li class="media-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/ru/5/51/Война_и_мир_обложка.jpg" alt="Война и мир">
+                    <span>Война и мир (Л. Толстой)</span>
+                </li>
+                <li class="media-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/ru/c/c4/Пикник_на_обочине_обложка.jpg" alt="Пикник на обочине">
+                    <span>Пикник на обочине (А. и Б. Стругацкие)</span>
+                </li>
+                <li class="media-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/ru/7/6e/Герой_Нашего_Времени_обложка.jpg" alt="Герой нашего времени">
+                    <span>Герой нашего времени (М. Лермонтов)</span>
+                </li>
+                <!-- ...ещё 45 книг по аналогии -->
+            </ul>
+        </div>
+    </section>
+    <footer>
+        <p>© 2024 Поздравления выпускникам всех городов России!</p>
+    </footer>
+
+    <script>
+        function showTab(tab) {
+            document.getElementById('comics').style.display = tab === 'comics' ? 'block' : 'none';
+            document.getElementById('books').style.display = tab === 'books' ? 'block' : 'none';
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            document.querySelector('.tab-btn[onclick="showTab(\'' + tab + '\')"]').classList.add('active');
+        }
+    </script>
+</body>
+</html>
